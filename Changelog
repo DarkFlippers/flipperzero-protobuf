@@ -1,10 +1,12 @@
 # Changelog
 
+## [0.31]
+### Fixed
+- System message: UpdateResponse: result codes from 7 on match the firmware, which added ManifestPointerCheckError = 7 in July 2023
+
 ## [0.30]
 ### Added
 - Storage: offset and size in ReadRequest, ranged flag in ReadResponse
-### Fixed
-- System message: UpdateResponse: result codes from 7 on match the firmware, which added ManifestPointerCheckError = 7 in July 2023
 
 ## [0.29]
 ### Added

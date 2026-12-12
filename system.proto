@@ -70,6 +70,8 @@ message UpdateRequest {
 }
 
 message UpdateResponse {
+    // The firmware sends its UpdatePrepareResult (lib/update_util/update_operation.h)
+    // as this code without translating it, so the two must keep the same values.
     enum UpdateResultCode {
         OK = 0;
         ManifestPathInvalid = 1;
@@ -78,10 +80,11 @@ message UpdateResponse {
         StageMissing = 4;
         StageIntegrityError = 5;
         ManifestPointerError = 6;
-        TargetMismatch = 7;
-        OutdatedManifestVersion = 8;
-        IntFull = 9;
-        UnspecifiedError = 10;
+        ManifestPointerCheckError = 7;
+        TargetMismatch = 8;
+        OutdatedManifestVersion = 9;
+        IntFull = 10;
+        UnspecifiedError = 11;
     }
     UpdateResultCode code = 1;
 }
